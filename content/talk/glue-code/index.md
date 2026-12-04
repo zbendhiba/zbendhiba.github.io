@@ -1,23 +1,15 @@
 ---
-title: "The Glue Code You Keep Rewriting: Quarkus Has an Integration Framework"
+title: "The Glue Code You Keep Rewriting - Integration Patterns on Quarkus"
 layout: page
 link: /talk/glue-code/
 ---
 
-# 🇬🇧  The Glue Code You Keep Rewriting: Quarkus Has an Integration Framework
+# 🇬🇧  The Glue Code You Keep Rewriting - Integration Patterns on Quarkus
 
 #### Abstract
 
-Look at your last project. A scheduled method walking a directory and sorting files into done and error folders. A Set of IDs you already handled, so a retry doesn't charge the customer twice. A Map and a timer, batching events per customer before sending them on.
+Every integration project ends up with the same code. A scheduled method that walks a directory and sorts files into done and error folders. A `Set` of IDs we have already handled, so a retry doesn't charge the customer twice. A `Map` and a timer that batches events per customer before sending them on. It works, and these days it only takes a few minutes to generate. Then we write it again on the next project.
 
-You wrote all of it by hand. You wrote the same thing on the project before that.
+All of these have names. They were written down twenty years ago in the book [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/), and they ship implemented and tested in [Apache Camel](https://camel.apache.org/). In this talk, we'll take a real Quarkus service and delete its glue code, one pattern at a time.
 
-Each one has a name, written down twenty years ago in Enterprise Integration Patterns, and shipped implemented and tested in [Apache Camel](https://camel.apache.org/).
-
-We take one real Quarkus service and delete its glue code, one pattern at a time. Then we keep going. The flow gets stateful. It survives a restart. And it is still ordinary Quarkus development, dev mode and native build included. Somewhere in there it stops being plumbing.
-
-Java has had an integration framework for twenty years. It runs on Quarkus.
-
-You do not need to know Apache Camel to follow.
-
-Come for the deletions. Stay for what they turn into.
+You don't need to know Apache Camel to follow. By the end of this talk, you'll be able to spot the patterns hiding in your own services, and let a twenty-year-old integration framework handle them instead.

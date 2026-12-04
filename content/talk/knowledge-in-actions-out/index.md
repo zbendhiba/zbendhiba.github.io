@@ -8,10 +8,8 @@ link: /talk/knowledge-in-actions-out/
 
 #### Abstract
 
-Your Quarkus AI service has a model, a memory, and tools. Two questions decide what it's worth in production. Where does its knowledge come from, and what is it allowed to do?
+A Quarkus AI service is quick to start: a model, a memory, and a few tools. What decides its value in production is everything around it. The knowledge it answers from, and the systems it is allowed to act on. Both live outside your application, in the systems you already run.
 
-Both answers live outside your code, in the systems you already run. You can hand-write a tool for each one. Then you add the retry, the error handling, and somewhere to park what failed so you can replay it. [Camel Quarkus](https://camel.apache.org/camel-quarkus/next/) comes with all of that, in both directions.
+[Camel Quarkus](https://camel.apache.org/camel-quarkus/next/) brings Apache Camel's connectors and its error handling into Quarkus, and it works on both sides of an AI service. In this talk, I will build one service with [Quarkus LangChain4j](https://docs.quarkiverse.io/quarkus-langchain4j/dev/) and use Camel twice. First for knowledge in: an ingestion pipeline that gets your documents into the vector store and keeps them fresh, without a sync job of your own. Then for actions out: a Camel route exposed as a tool the service can call, right next to the ones you wrote yourself.
 
-One demo app, two halves. **Knowledge in:** an ingestion pipeline gets your documents into the store and keeps them fresh, without a sync job of your own. **Actions out:** a Camel route becomes a tool your AI service can call, right next to the ones you wrote yourself.
-
-Same app, same store. We just turn the arrow around.
+Join me to see how [Apache Camel](https://camel.apache.org/) and Quarkus LangChain4j work together to build AI services that know your data and act on your systems!
