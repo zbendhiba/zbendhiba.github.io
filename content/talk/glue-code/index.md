@@ -8,8 +8,10 @@ link: /talk/glue-code/
 
 #### Abstract
 
-Every integration project ends up with the same code. A scheduled method that walks a directory and sorts files into done and error folders. A `Set` of IDs we have already handled, so a retry doesn't charge the customer twice. A `Map` and a timer that batches events per customer before sending them on. It works, and these days it only takes a few minutes to generate. Then we write it again on the next project.
+We keep writing the same integration code. A scheduled method that walks a directory and sorts files into done and error folders. And a table of IDs we have already handled, so a retry doesn't process the same event twice.
 
-All of these have names. They were written down twenty years ago in the book [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/), and they ship implemented and tested in [Apache Camel](https://camel.apache.org/). In this talk, we'll take a real Quarkus service and delete its glue code, one pattern at a time.
+Both have names. They were written down more than twenty years ago in [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/), along with many others, and they ship implemented and tested in [Apache Camel](https://camel.apache.org/). In this talk, we'll take a [Quarkus](https://quarkus.io/) application and hand that code over to Camel, one pattern at a time.
 
-You don't need to know Apache Camel to follow. By the end of this talk, you'll be able to spot the patterns hiding in your own services, and let a twenty-year-old integration framework handle them instead.
+You don't need to know Camel to follow. By the end, you'll have names for the code you keep rewriting.
+
+Join me to see how light your integration code can get with Camel!
