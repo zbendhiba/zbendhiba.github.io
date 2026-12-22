@@ -8,13 +8,14 @@ layout: page
 
 | Date | Event | Details |
 | ------------- |---------------|:------:|
-| Dec-09 | [Open Source Experience 2026](https://www.opensource-experience.com/)|🇫🇷 Des "good first issues" à contributeur régulier : comment proposer une échelle de progression ? - Table ronde animée par [Marie Sacksick](https://www.linkedin.com/in/marie-sacksick/) |
-| Nov-04 | [Devoxx Morocco](https://devoxx.ma/)|🇬🇧 [AI Agents Meet the New MCP](/talk/ai-agents-new-mcp/) |
+| Jan-29 | [ElleStime](https://www.linkedin.com/company/ellestime/about/)|🇫🇷 Journée de sensibilisation aux sciences/maths pour des collégien-nes de l'Académie de Besançon |
 
 ## 2026
 
 | Date | Event | Details |
 | ------------- |---------------|:------:|
+| Dec-09 | [Open Source Experience 2026](https://www.opensource-experience.com/)|🇫🇷 Des "good first issues" à contributeur régulier : comment proposer une échelle de progression ? - Table ronde animée par [Marie Sacksick](https://www.linkedin.com/in/marie-sacksick/) |
+| Nov-04 | [Devoxx Morocco](https://devoxx.ma/)|🇬🇧 [AI Agents Meet the New MCP](/talk/ai-agents-new-mcp/) |
 | May-06 | [Duchess France](https://www.duchess-france.fr/)|🇫🇷 [L'intégration intelligente : Quand vos flux de données deviennent autonomes](/talk/integration-intelligente/) |
 | Apr-23 | [Devoxx France](https://www.devoxx.fr/)|🇫🇷🇬🇧 [Meet with Quarkus](https://m.devoxx.com/events/devoxxfr2026/talks/165202/meet-with-quarkus) with [Max Rydahl Andersen](https://www.linkedin.com/in/maxrydahlandersen/) |
 
